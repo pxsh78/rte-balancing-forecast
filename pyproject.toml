@@ -1,0 +1,25 @@
+[project]
+name = "rte-balancing-forecast"
+version = "0.1.0"
+description = "Collecte des données d'équilibrage RTE (aFRR, Balancing Capacity) et prévision"
+readme = "README.md"
+requires-python = ">=3.12"  # imposé par tsicl
+dependencies = [
+    "requests>=2.31",
+    "pandas>=2.1",
+    "pyarrow>=14",
+    "python-dotenv>=1.0",
+    "tqdm>=4.66",
+    "scikit-learn>=1.5",
+    "tsicl>=0.3.0",  # TS-ICL v2 (EDF R&D) — licence non commerciale
+]
+
+[project.optional-dependencies]
+notebooks = ["plotly>=5", "kaleido", "ipykernel", "nbformat"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["fetch_rte", "forecast", "learned", "parameters"]
