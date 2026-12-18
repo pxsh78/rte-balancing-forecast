@@ -1,0 +1,20 @@
+# secrets
+.env
+
+# environnements
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+
+# poids du modèle (~350 Mo, téléchargés automatiquement par tsicl)
+models/
+
+# données : cache brut, et prix 4 s (188 Mo, au-delà de la limite GitHub) publiés en release
+datas/raw/
+datas/afrr_marginal_price.parquet
+
+.ipynb_checkpoints/
+.DS_Store
+*.tmp
+*.pkl

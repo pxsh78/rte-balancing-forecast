@@ -1,0 +1,17 @@
+,,MAE,± 95 %
+up,veille,86.69,10.12
+up,linéaire,56.419,6.686
+up,boosting,59.133,8.04
+up,forêt,57.958,7.871
+down,veille,96.034,15.385
+down,linéaire,60.233,8.687
+down,boosting,61.444,8.49
+down,forêt,60.978,8.558
+cap_up,veille,11.4,1.925
+cap_up,linéaire,9.339,1.105
+cap_up,boosting,9.638,1.024
+cap_up,forêt,9.166,1.022
+cap_down,veille,9.272,2.064
+cap_down,linéaire,8.202,1.404
+cap_down,boosting,7.856,1.482
+cap_down,forêt,8.375,1.352
